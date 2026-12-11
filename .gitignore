@@ -1,0 +1,28 @@
+# Archivos generados por CMake y Visual Studio
+build/
+verificacion/build/
+verificacion/JUCE/
+**/CMakeFiles/
+**/CMakeCache.txt
+**/*.sln
+**/*.vcxproj*
+**/*.pdb
+**/*.obj
+**/*.ilk
+**/*.exe
+
+# Ajustes locales de editores (incluyen rutas específicas de este equipo)
+.vscode/
+.idea/
+
+# Copias históricas usadas como respaldo local, no necesarias para compilar
+verificacion/respaldo-*/
+
+# Archivos locales de credenciales
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json

@@ -1,0 +1,15 @@
+KEMAR HRTF measurements: Bill Gardner and Keith Martin, MIT Media Laboratory.
+Copyright 1994 MIT Media Laboratory.
+https://sound.media.mit.edu/resources/KEMAR.html
+Source: https://sound.media.mit.edu/resources/KEMAR/diffuse.zip
+Archive SHA-256: A48E73137390626EF1E45D1DE6A4D98530C6AA570E71B40F7C4442241ED5FA22
+
+The source page states:
+"It is provided free with no restrictions on use, provided the authors are cited
+when the data is used in any research or commercial application."
+
+DJ Music uses the diffuse-field equalized, horizontal (elevation 0) measurements.
+The compact set uses symmetrical pinnae; azimuths above 180 degrees are obtained
+by exchanging ears. KemarData.h preserves the original 44.1 kHz 16-bit samples.
+SpatialProcessor resamples these impulse responses for the playback device.
+This is a generic binaural model, not an individualized HRTF or head tracking.
